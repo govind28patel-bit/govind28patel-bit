@@ -8,9 +8,9 @@ UX and product designer in Pune, India. I test with people, redesign what isn't 
 
 ### Case studies
 
-<a href="https://govind28patel-bit.github.io/Electric-Flight-Aviation/"><img src="assets/card-vayu.webp" width="400" alt="Vayu: Making a 40-minute charging stop worth it"></a>
-<a href="https://govind28patel-bit.github.io/bank-of-baroda/"><img src="assets/card-bob.webp" width="400" alt="Bank of Baroda: 3 people tested, 8 problems found"></a>
 <a href="https://govind28patel-bit.github.io/caseflow/"><img src="assets/card-cashflow.webp" width="400" alt="Cashflow: Top 50, Design Pitch 2026"></a>
+<a href="https://govind28patel-bit.github.io/bank-of-baroda/"><img src="assets/card-bob.webp" width="400" alt="Bank of Baroda: 3 people tested, 10 problems found"></a>
+<a href="https://govind28patel-bit.github.io/Electric-Flight-Aviation/"><img src="assets/card-vayu.webp" width="400" alt="Vayu: Making a 40-minute charging stop worth it"></a>
 <a href="https://govind28patel-bit.github.io/Konecranes/"><img src="assets/card-konecranes.webp" width="400" alt="Konecranes: Team of 5, six design rounds"></a>
 <a href="https://govind28patel-bit.github.io/Beauty-Personal-Care/"><img src="assets/card-dermasafe.webp" width="400" alt="DermaSafe: 44-screen coded prototype"></a>
 <a href="https://govind28patel-bit.github.io/pet-health-care-app/"><img src="assets/card-pet.webp" width="400" alt="Furever Family: An SOS that calls a pet ambulance"></a>
